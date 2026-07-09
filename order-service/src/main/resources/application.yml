@@ -1,6 +1,15 @@
 spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    password: postgres
+    username: postgres
+    url: jdbc:postgresql://localhost:5432/orders
   application:
     name: payment-service
 
 server:
   port: 8080
+
